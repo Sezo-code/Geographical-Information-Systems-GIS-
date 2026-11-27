@@ -1,4 +1,4 @@
-<div align="center">
+ <div align="center">
 
 # NAKaina GIS
 ### Geospatial Building Intelligence Platform
@@ -16,46 +16,54 @@
 
 ---
 
-## Project overview
+## Project Overview
 
 **NAKaina GIS** is an interactive geospatial application for capturing, visualising and analysing building footprints across Sierra Leone. It combines building-footprint datasets, administrative boundaries, satellite basemaps and spatial analysis to help users understand the built environment at selected locations and within user-defined areas.
 
-Users can select a district or draw a polygon/rectangle on the map, inspect building footprints intersecting the selected area, calculate building-area statistics and compare available building data sources.
+Users can select a district or draw a polygon or rectangle on the map, inspect building footprints intersecting the selected area, calculate building-area statistics and compare available building data sources.
 
 The project is being developed with a Sierra Leone-first focus, with a longer-term vision of supporting wider geospatial, infrastructure and environmental intelligence applications.
 
-## Application preview
+## Application Preview
 
-### Building footprint analysis dashboard
+### 1. Building Footprint Analysis Dashboard
 
 The application displays building footprints over satellite imagery and summarises the selected area using building counts and footprint measurements.
 
-![NAKaina GIS analysis dashboard](assets/nakaina-analysis-dashboard.png)
+<p align="center">
+  <img src="./Screenshot%202026-10-28%20043407.png" alt="NAKaina GIS Building Footprint Analysis Dashboard" width="100%">
+</p>
 
-### Detailed building footprint visualisation
+### 2. Detailed Building Footprint Visualisation
 
 Building geometries are displayed as individual outlines, allowing users to inspect their spatial distribution across a selected area.
 
-![NAKaina GIS building footprint detail](assets/nakaina-building-footprints-detail.png)
+<p align="center">
+  <img src="./Screenshot%20(121).png" alt="NAKaina GIS Detailed Building Footprint Visualisation" width="100%">
+</p>
 
-### Custom area selection
+### 3. Custom Area Selection
 
 Users can draw a custom geographical boundary and analyse the building footprints that intersect it.
 
-![NAKaina GIS custom area analysis](assets/nakaina-custom-area-analysis.png)
+<p align="center">
+  <img src="./Screenshot%202026-10-27%20195735.png" alt="NAKaina GIS Custom Area Selection" width="100%">
+</p>
 
 ---
 
-## Key capabilities
+## Key Capabilities
 
-### 1. Interactive geospatial mapping
+### 1. Interactive Geospatial Mapping
+
 - Interactive map with satellite basemap.
 - Custom polygon and rectangle selection.
 - District-level geographical selection.
 - Map navigation, zoom and full-screen controls.
-- Display of administrative/district boundaries.
+- Display of administrative and district boundaries.
 
-### 2. Building footprint analytics
+### 2. Building Footprint Analytics
+
 - Visualisation of individual building footprints.
 - Count of buildings intersecting a selected area.
 - Total building footprint area in square metres and hectares.
@@ -63,20 +71,23 @@ Users can draw a custom geographical boundary and analyse the building footprint
 - Smallest and largest footprint measurements.
 - Distinction between buildings fully inside and buildings intersecting the selection boundary.
 
-### 3. Building data source comparison
+### 3. Building Data Source Comparison
+
 - DMC building footprint dataset as the primary source shown in the application.
 - Google Open Buildings comparison option.
 - Adjustable Google Open Buildings confidence threshold.
 - Optional OpenStreetMap building comparison.
 - Independent source summaries for the same selected area.
 
-### 4. Optional OpenStreetMap overlays
+### 4. Optional OpenStreetMap Overlays
+
 - Roads.
 - Waterways.
 - Water bodies.
 - Search for places using OpenStreetMap data, where configured.
 
-### 5. Analytical outputs
+### 5. Analytical Outputs
+
 - Summary KPIs for the selected area.
 - Source comparison table.
 - Building-level attribute table.
@@ -85,11 +96,11 @@ Users can draw a custom geographical boundary and analyse the building footprint
 
 ---
 
-## Sample results shown in the application
+## Sample Results Shown in the Application
 
 The screenshots document two example selections. These figures describe only the selected areas visible in the application; they are **not national totals**.
 
-| Metric | Example selection A | Example selection B |
+| Metric | Example Selection A | Example Selection B |
 |---|---:|---:|
 | Buildings intersecting | 109,267 | 6,676 |
 | Total footprint area | 914.19 ha | 58.90 ha |
@@ -97,25 +108,25 @@ The screenshots document two example selections. These figures describe only the
 
 The larger selection also displays a distinction between the total area of intersecting building geometries and the portion of footprint area lying inside the selected boundary. This distinction matters when interpreting spatial coverage.
 
-> **Interpretation note:** The map display may be capped for performance, while the application indicates that statistics use the buildings in the full selection. Always refer to the application’s displayed calculation notes and selected-area context when reporting results.
+> **Interpretation note:** The map display may be capped for performance, while the application indicates that statistics use the buildings in the full selection. Always refer to the application's displayed calculation notes and selected-area context when reporting results.
 
 ---
 
-## Analytical workflow
+## Analytical Workflow
 
-1. **Load geospatial datasets** — read building footprints and administrative boundaries.
-2. **Choose an area** — select a district or draw a custom polygon/rectangle.
-3. **Run spatial intersection** — identify building geometries that intersect the selected boundary.
-4. **Calculate footprint metrics** — calculate individual areas and aggregate building counts and area statistics.
-5. **Compare sources** — analyse enabled building datasets independently for the same selected area.
-6. **Explore results** — inspect the map, summary KPIs, comparison table and building-level attributes.
-7. **Export outputs** — use the export options available in the application.
+1. **Load geospatial datasets** — Read building footprints and administrative boundaries.
+2. **Choose an area** — Select a district or draw a custom polygon or rectangle.
+3. **Run spatial intersection** — Identify building geometries that intersect the selected boundary.
+4. **Calculate footprint metrics** — Calculate individual areas and aggregate building counts and area statistics.
+5. **Compare sources** — Analyse enabled building datasets independently for the same selected area.
+6. **Explore results** — Inspect the map, summary KPIs, comparison table and building-level attributes.
+7. **Export outputs** — Use the export options available in the application.
 
-## Technology
+## Technology Stack
 
 The screenshots and project workflow indicate the following technologies and data sources:
 
-| Technology / data | Role |
+| Technology / Data | Role |
 |---|---|
 | Python | Application logic and geospatial processing |
 | Streamlit | Interactive application interface |
@@ -123,8 +134,8 @@ The screenshots and project workflow indicate the following technologies and dat
 | Folium / Leaflet | Interactive map rendering and drawing tools |
 | Shapely | Geometry operations |
 | Pandas | Tabular data handling |
-| Google Satellite basemap | Satellite imagery context |
-| DMC building footprints | Primary building-footprint source shown |
+| Google Satellite Basemap | Satellite imagery context |
+| DMC Building Footprints | Primary building-footprint source shown |
 | Google Open Buildings | Optional comparison dataset |
 | OpenStreetMap | Optional buildings and geographic overlays |
 
@@ -132,7 +143,7 @@ The screenshots and project workflow indicate the following technologies and dat
 
 ---
 
-## Potential use cases
+## Potential Use Cases
 
 - Building and settlement inventory.
 - Urban and regional planning support.
@@ -142,24 +153,26 @@ The screenshots and project workflow indicate the following technologies and dat
 - Land-use planning support.
 - Baseline information for disaster-risk and environmental studies.
 
-## Development roadmap
+## Development Roadmap
 
 The following are proposed extensions, not claims that these capabilities are already implemented.
 
-| Phase | Proposed development |
+| Phase | Proposed Development |
 |---|---|
-| **1 — Building intelligence** | Improve building coverage, validation, district summaries, source comparison and export workflows. |
-| **2 — Environmental intelligence** | Add land-cover analysis, vegetation monitoring, deforestation and urban expansion analysis. |
-| **3 — Climate risk intelligence** | Integrate rainfall, elevation, drainage and historical hazard data to assess flood exposure; explore urban heat and coastal change analysis. |
-| **4 — AI-enabled geospatial analytics** | Explore automated feature extraction, satellite-image classification and predictive spatial modelling. |
+| **1 — Building Intelligence** | Improve building coverage, validation, district summaries, source comparison and export workflows. |
+| **2 — Environmental Intelligence** | Add land-cover analysis, vegetation monitoring, deforestation and urban expansion analysis. |
+| **3 — Climate Risk Intelligence** | Integrate rainfall, elevation, drainage and historical hazard data to assess flood exposure; explore urban heat and coastal change analysis. |
+| **4 — AI-Enabled Geospatial Analytics** | Explore automated feature extraction, satellite-image classification and predictive spatial modelling. |
 
-### Climate and environmental expansion
+### Climate and Environmental Expansion
 
-NAKaina's building footprints and geographical boundaries can provide an important exposure layer for future climate-risk studies. However, building footprints alone do not establish that a building is at risk. Credible assessments would also require relevant hazard and vulnerability datasets, such as elevation, rainfall, drainage, flood observations, shoreline change and population or asset information.
+NAKaina's building footprints and geographical boundaries can provide an important exposure layer for future climate-risk studies. However, building footprints alone do not establish that a building is at risk.
+
+Credible assessments would also require relevant hazard and vulnerability datasets, such as elevation, rainfall, drainage, flood observations, shoreline change and population or asset information.
 
 ---
 
-## Data, performance & responsible use
+## Data, Performance & Responsible Use
 
 - Large geospatial datasets may be stored locally and should not be committed to GitHub unless their licences, size and redistribution terms permit it.
 - Keep local file paths, credentials, API keys and private data out of source control.
@@ -168,32 +181,40 @@ NAKaina's building footprints and geographical boundaries can provide an importa
 - A visual map display limit is not necessarily the same as the number of features used for statistical calculations.
 - Confirm the licence and attribution requirements for each dataset and basemap before public deployment.
 
-## Repository structure
+## Repository Structure
 
-A suggested repository layout is:
+The current repository contains the README, screenshots and a ZIP package. The following is a suggested structure for the complete application:
 
 ```text
 NAKaina-GIS/
+│
 ├── README.md
+├── NAKaina-GIS-GitHub-Upload-FIXED.zip
+├── Screenshot (121).png
+├── Screenshot 2026-10-27 195735.png
+├── Screenshot 2026-10-28 043407.png
+│
 ├── app.py
 ├── requirements.txt
-├── assets/
-│   ├── nakaina-analysis-dashboard.png
-│   ├── nakaina-building-footprints-detail.png
-│   └── nakaina-custom-area-analysis.png
+│
 ├── data/
 │   └── README.md
-└── docs/
-    ├── methodology.md
-    ├── data-sources.md
-    └── roadmap.md
+│
+├── docs/
+│   ├── methodology.md
+│   ├── data-sources.md
+│   └── roadmap.md
+│
+└── assets/
 ```
 
-This download includes the **README and screenshot assets**. Add your actual application source files, dependency file and supporting documentation to the repository before publishing.
+*The application source files, dependency file and supporting documentation should be added when ready. The ZIP package is retained as a repository file; its contents are not automatically available as individual source files.*
 
-## Running the application
+## Running the Application
 
-The exact launch command depends on the entry-point filename and dependencies in your project. For a Streamlit application whose entry point is `app.py`, a typical local launch is:
+The exact launch command depends on the entry-point filename and dependencies in your project.
+
+For a Streamlit application whose entry point is `app.py`, a typical local launch is:
 
 ```bash
 pip install -r requirements.txt
@@ -202,9 +223,11 @@ streamlit run app.py
 
 Update the command if your application uses a different entry-point filename.
 
-## Project status
+## Project Status
 
-**Active development.** The current documented focus is interactive building-footprint mapping and spatial analysis for selected areas in Sierra Leone.
+**Active Development**
+
+The current documented focus is interactive building-footprint mapping and spatial analysis for selected areas in Sierra Leone.
 
 ## Vision
 
